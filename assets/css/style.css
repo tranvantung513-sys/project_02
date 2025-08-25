@@ -1,0 +1,151 @@
+. {
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  font-size: 1.6rem;
+  font-family: Poppins, sans-serif;
+}
+/* =====HERO===== */
+.hero {
+  background-color: #fffcf4;
+}
+.content {
+  width: 1170px;
+  height: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: calc(100%-48px);
+}
+.hero .header {
+  display: flex;
+  padding-top: 36px;
+  align-items: center;
+}
+.hero .nav ul {
+  display: flex;
+  align-items: center;
+}
+.nav {
+  margin-left: auto;
+}
+.hero .nav li {
+  margin-left: 40px;
+}
+.hero .nav a {
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px;
+  color: #5f5b53;
+}
+
+.hero .nav li a :hover {
+  text-decoration: underline;
+  text-shadow: 1px 0 0 currentColor;
+}
+
+a {
+  text-decoration: none;
+}
+.hero .nav .home {
+  position: relative;
+  color: #171100;
+  text-align: center;
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 28px; /* 175% */
+}
+.hero .nav .home::before {
+  position: absolute;
+  width: 12px;
+  height: 2px;
+  border-radius: 1px;
+  display: block;
+  content: "";
+  background-color: #171100;
+  bottom: -1px;
+  left: 1px;
+}
+.btn {
+  display: inline-block;
+  min-width: 118px;
+  padding: 0 16px;
+  line-height: 50px;
+  font-weight: 600;
+  font-size: 1.6rem;
+  text-align: center;
+  color: #ffffff;
+  background: #171100;
+  border-radius: 999px;
+}
+.hero .action .btn_action {
+  margin-left: 70px;
+  min-width: 118px;
+  min-height: 50px;
+  text-align: center;
+  line-height: 50px; /* 175% */
+}
+
+/* body */
+.body {
+  display: flex;
+  margin-top: 72px;
+}
+.body .IMAGE {
+  position: relative;
+    width: 48%;
+}
+.body .images {
+  
+  width: 470px;
+  height: 685px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+.body .texts {
+  width: 52%;
+  padding: 64px 0 0 130px;
+.body .title {
+  color: #171100;
+  font-family: Sen;
+  font-size: 58px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 68px; /* 117.241% */
+  letter-spacing: -1.16px;
+}
+.body .desc {
+  margin-top: 22px;
+  color: #5f5b53;
+  font-family: Poppins;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 166.667% */
+}
+.body .row {
+  margin-top: 38px;
+  display: flex;
+  text-align: center;
+}
+.row .btn-see {
+  width: 180px;
+  height: 64px;
+  text-align: center;
+  flex-shrink: 0;
+  border-radius: 32px;
+  background: #ffb900;
+}
+.course {
+  display: flex;
+}
+.base {
+  position: absolute;
+  left: 0;
+}
